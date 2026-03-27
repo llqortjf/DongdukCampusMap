@@ -1,0 +1,37 @@
+[
+    {
+        "itemName" : "학생증",
+        "itemInfoContent" : "학교를 출입하기 위해 필요한 카드.\n입학할 때 발급되지만...\n동덕을 구해달라며\n덤보가 어디선가 물어왔다.",
+        "itemImage" :"image/UI/인벤토리_아이템/아이템_학생증.png"
+    },
+    {
+        "itemName" : "솜이쮸",
+        "itemInfoContent" : "달콤한 복숭아 맛!\n이걸 들고 다니면 어쩐지....\n친구가 생길 거 같은 기분이 든다!",
+        "itemImage" : "image/UI/인벤토리_아이템/아이템_마이쮸.png"
+    },
+    {
+        "itemName" : "커피",
+        "itemInfoContent" : "솜솜이들의 필수 포션.\n얼어죽지 않을 정도로 시원하다.\n조금 있다 잠이 깰 것 같은 기분이 든다.",
+        "itemImage" : "image/UI/인벤토리_아이템/아이템_커피.png"
+    },
+    {
+        "itemName" : "지도",
+        "itemInfoContent" : "작지만 에쁜 동덕의 월곡캠퍼스이다.",
+        "itemImage" : "image/UI/인벤토리_아이템/아이템_지도.png"
+    },
+    {
+        "itemName" : "솜리톨",
+        "itemInfoContent" : "입안이 시원해지는\n츄츄츄츄 츄잉껌~\n조금 있다 시원해질 것 같은\n느낌이 든다.",
+        "itemImage" : "image/UI/인벤토리_아이템/아이템_자일리톨.png"
+    },
+    {
+        "itemName" : "아이스티",
+        "itemInfoContent" : "생각이 많을 땐 아이스티지~\n시원하게 한잔 마시고 오늘도 화이팅!\n조금 있다 기분이 상쾌해질 것 같은\n기분이 든다.",
+        "itemImage" : "image/UI/인벤토리_아이템/아이템_아이스티.png"
+    },
+    {
+        "itemName" : "Tip 모음집",
+        "itemInfoContent" : "팁 모음집이다.",
+        "itemImage" : "image/UI/인벤토리_아이템/아이콘_팁.png"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "portrait" : "image/캐릭터전신/주인공 SD 전신_기본.png"
+    },
+    {
+        "portrait" : "image/캐릭터전신/주인공 SD 전신_당황.png"
+    },
+    {
+        "portrait" : "image/캐릭터전신/주인공 SD 전신_슬픔.png"
+    },
+    {
+        "portrait" : "image/캐릭터전신/주인공 SD 전신_심각.png"
+    },
+    {
+        "portrait" : "image/캐릭터전신/주인공 SD 전신_웃음.png"
+    },
+    {
+        "portrait" : "image/캐릭터전신/주인공 SD 전신_힘듦.png"
+    }
+]

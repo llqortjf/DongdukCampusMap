@@ -1,0 +1,64 @@
+-----------------------------------------------------------------------------------------
+--
+-- systemPanel.lua
+--
+-----------------------------------------------------------------------------------------
+
+local composer = require( "composer" )
+local scene = composer.newScene()
+
+--[[중요!! 
+    local systemPanel = require("systemPanel") 필요. 상단 scene함수 밖에 작성
+]]
+--[[
+    3초후에 자동닫힘.
+    닫기 클릭시 바로 닫힘.
+]]
+
+local function systemPanel ( systemMessage )
+	-- 각 씬에서 적절한 문자열 넘겨주기.
+
+    -- 오브젝트 들
+    -- 그룹화
+    local systemGroup = display.newGroup()
+
+    -- 시스템 창
+    local systemPanel = display.newImage("image/UI/시스템창.png")
+    systemPanel.x, systemPanel.y = display.contentWidth / 2, display.contentHeight / 2
+    -- 나가기 버튼
+    local exitButton = display.newImage("image/UI/선택UI/선택UI_끄기버튼.png")
+    exitButton.x, exitButton.y = display.contentWidth * 0.785, display.contentHeight * 0.23
+    -- 시스템 창 제목 부분 "시스템 메시지"
+    local systemTitle = display.newText("시스템 메시지", systemPanel.x, systemPanel.y - 285, font)
+    systemTitle.size = 80
+    systemTitle:setFillColor(1)
+    -- 글자 설정. lua 개발자 문서 참고하였습니다.
+    local options = 
+    {
+        text = systemMessage, -- 매개변수를 텍스트에
+        x = systemPanel.x,
+        y = systemPanel.y + 70,
+        width = systemPanel.contentWidth * 0.8,
+        height = systemPanel.contentHeight * 0.7,
+        font = font,   
+        align = "left"  -- Alignment parameter
+    }
+    local content = display.newText(options)
+    content.size = 80
+    content:setFillColor(0)
+
+    -- 씬 정리 ---------------------------------------------------------------------------
+    systemGroup:insert(systemPanel)
+    systemGroup:insert(exitButton)
+    systemGroup:insert(content)
+    systemGroup:insert(systemTitle)
+
+    -- 시스템 창 닫는 함수 -------------------------------------------------------------------------
+    function removeSystemPanel( event )
+        display.remove( systemGroup )
+    end
+    systemPanelTimer = timer.performWithDelay(3000, removeSystemPanel)
+    exitButton:addEventListener("tap", removeSystemPanel)
+end
+
+return systemPanel

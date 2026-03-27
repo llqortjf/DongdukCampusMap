@@ -1,0 +1,24 @@
+
+-- 입장 가능
+
+-- 미니 게임 O
+백주년 - building1
+숭인관 - building2
+약학관 - building3
+예지관 - building4
+음악관 - building5
+인문관 - building6
+춘강 - building7
+
+-- 미니 게임 X
+대학원 - building8
+본관 - building9
+
+
+
+
+-- 입장 불가능
+목화관 - building11
+운동장 - building12
+인덕관 - building13
+학생관 - building14

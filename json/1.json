@@ -1,0 +1,27 @@
+[
+    {
+        "playerCheck" : true,
+        "portrait" : "image/player.png",
+        "speaker" : "솜솜이",
+        "text" : "테스트용스크립트1 Lorem ipsum dolor sit amet, consectetur"
+    },
+    {
+        "portrait" : "image/player.png",
+        "speaker" : "솜솜이",
+        "text" : "테스트용스크립트2 Lorem ipsum dolor sit amet, consectetur adipisicing elit, 글자수 많으면 자동 끊김. do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    },
+    {
+        "speaker" : "컴퓨터",
+        "portrait" : "image/bunny.png",
+        "text" : "테스트용스크립트3 Lorem ipsum dolor sit amet, consectetur"
+    },
+    {
+        "portrait" : "image/player.png",
+        "speaker" : "솜솜이",
+        "text" : "테스트용스크립트4"
+    },
+    {
+        "text" : "테스트용스크립트5 초상화 x"
+    }
+
+]

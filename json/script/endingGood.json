@@ -1,0 +1,52 @@
+[
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_기본.png",
+        "speaker" : "@@",
+        "text" : ["학교를 뒤덮은 핑크색이\n점점 걷히고있어..!"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_웃음.png",
+        "speaker" : "덤보",
+        "text" : ["드디어 해방이다냐옹-!"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_웃음.png",
+        "speaker" : "덤보",
+        "text" : ["학교를 위해 열심히 뛰어줘서 참 고맙다냐옹."]
+    },
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_웃음.png",
+        "speaker" : "@@",
+        "text" : ["이정도야 뭘, 나도 이제 어엿한 동덕인인걸."]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_웃음.png",
+        "speaker" : "덤보",
+        "text" : ["이제 저주도 풀어졌으니 나도 이만 돌아가 보겠다냐옹."]
+    },
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_슬픔.png",
+        "speaker" : "@@",
+        "text" : ["더이상 못본다니 그건 너무 슬프다…"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_웃음.png",
+        "speaker" : "덤보",
+        "text" : ["무슨 소릴, 내 소개를 까먹은거냐옹?\n나는 이 학교의 고양이 덤보라냐옹-!"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_웃음.png",
+        "speaker" : "덤보",
+        "text" : ["지금처럼 두발로 선 모습은 아니겠지만\n다음에 날 보면 꼭 예뻐해줘야 한다냐옹."]
+    },
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_웃음.png",
+        "speaker" : "@@",
+        "text" : ["응, 약속할게!"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_웃음.png",
+        "speaker" : "덤보",
+        "text" : ["학교생활 열심히 하라냐옹.\n우리 솜냥이들도 열심히 응원하겠다냐옹~"]
+    }
+]

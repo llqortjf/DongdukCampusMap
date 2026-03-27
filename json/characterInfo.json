@@ -1,0 +1,17 @@
+[
+    {
+        "characterName" : "@@",
+        "characterInfoContent" : "주인공",
+        "characterImage" :"image/캐릭터전신/주인공 SD 전신_기본.png"
+    },
+    {
+        "characterName" : "덤보",
+        "characterInfoContent" : "덤보 귀여워",
+        "characterImage" :"image/캐릭터전신/고양이 SD 전신_기본.png"
+    },
+    {
+        "characterName" : "보리",
+        "characterInfoContent" : "보리 귀여워",
+        "characterImage" :"image/캐릭터전신/매점 고양이.png"
+    }
+]

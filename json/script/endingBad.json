@@ -1,0 +1,37 @@
+[
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_힘듦.png",
+        "speaker" : "@@",
+        "text" : ["음… 기분이 이상해…\n속이 울렁거리는 느낌…?"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_당황.png",
+        "speaker" : "덤보",
+        "text" : ["너 체력이..!"]
+    },
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_당황.png",
+        "speaker" : "@@",
+        "text" : ["체력이 왜..?!"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_당황.png",
+        "speaker" : "덤보",
+        "text" : ["체력이 떨어지면 너도 저주에 걸린다냐옹-!\n이제 돌이킬 수 없다냐옹…"]
+    },
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_심각.png",
+        "speaker" : "@@",
+        "text" : ["돌이킬 수 없으면 어떻게 되는데?"]
+    },
+    {
+        "portrait" : "image/portrait/고양이 SD 전신_심각.png",
+        "speaker" : "덤보",
+        "text" : ["다른 학생들처럼 학교에 갇혀버리게 된다냐옹…"]
+    },
+    {
+        "portrait" : "image/portrait/주인공 SD 전신_슬픔.png",
+        "speaker" : "@@",
+        "text" : ["학교에 갇혀버린다니…\n누가 좀 도와주세요~~!!"]
+    }
+]
